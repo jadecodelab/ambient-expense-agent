@@ -1,7 +1,8 @@
 # ambient-expense-agent
 
-Simple ReAct agent
-Agent generated with `agents-cli` version `0.5.0`
+An ambient expense-approval AI agent built using Google's **ADK 2.0 Graph Workflow API**.
+
+This project is part of the **Kaggle 5-Day AI Agents: Intensive Vibe Coding Course With Google**.
 
 ## Project Structure
 
